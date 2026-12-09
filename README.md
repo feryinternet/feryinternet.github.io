@@ -18,6 +18,7 @@ A fast, lightweight, and powerful local media and streaming player engineered fo
 ---
 
 ## 🔒 Privacy & Transparency
+* **Privacy Policy:** [Read Privacy Policy](https://feryinternet.github.io/privacy-policy-mpd/)
 * **App-ads.txt Verification:** [View app-ads.txt](https://feryinternet.github.io/app-ads.txt)
 * **Disclaimer:** MPD Player does not provide, host, or broadcast any media content. Users must provide their own content legally.
 
