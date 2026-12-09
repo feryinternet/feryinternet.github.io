@@ -1,4 +1,3 @@
-
 # LGA775 Studios
 
 Welcome to the official developer page of **LGA775 Studios**. We build fast, lightweight, and user-friendly multimedia applications for Android and Android TV.
